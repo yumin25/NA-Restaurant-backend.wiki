@@ -14,8 +14,11 @@
 ### Response Body
 ```json
 {
-	"username":"",
-	"email":"",
-	"password":""
+    "user": {
+        "id": 4,
+        "username": "harry",
+        "email": "potter@gmail.com"
+    },
+    "token": "b9542fd40345030450aefladf376603"
 }
 ```
