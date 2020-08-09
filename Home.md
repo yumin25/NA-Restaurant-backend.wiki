@@ -5,9 +5,10 @@
 ### Request Body
 ```json
 {
-	"username":"harry",
-	"email":"potter@gmail.com",
-	"password":"123456"
+    "username": "harry",
+    "email": "aa@gmail.com",
+    "password": "aaaaaa",
+    "nickname": "potter"
 }
 ```
 
@@ -15,10 +16,11 @@
 ```json
 {
     "user": {
-        "id": 4,
-        "username": "harry",
-        "email": "potter@gmail.com"
+        "id": 2,
+        "username": "aa@gmail.com",
+        "email": "aa@gmail.com",
+        "nickname": "potter"
     },
-    "token": "b9542fd40345030450aefladf376603"
+    "token": "904d44db8casdf5d35d0426542ed0e62d5"
 }
 ```
