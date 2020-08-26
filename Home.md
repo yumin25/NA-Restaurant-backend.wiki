@@ -24,3 +24,14 @@
     "token": "904d44db8casdf5d35d0426542ed0e62d5"
 }
 ```
+# auth/login/
+***
+
+## POST
+### Request Body
+```json
+{
+    "username": "aa@gmail.com",
+    "password": "aaaaaa"
+}
+```
