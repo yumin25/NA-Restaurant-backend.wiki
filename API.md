@@ -1,4 +1,4 @@
-# auth/usercreate/
+# auth/createuser/
 ***
 
 ## POST
