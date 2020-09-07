@@ -114,3 +114,22 @@
     "image_2": null
 }
 ```
+
+# na/id/retrieverestaurant/
+***
+
+## GET
+### Response Body
+```json
+{
+    "restaurant_id": 1,
+    "restaurant_name": "bbbb",
+    "latitude": 11.1111,
+    "longitude": 11.1111,
+    "restaurant_address": "",
+    "business_hours": "",
+    "restaurant_phone": "",
+    "image_1": null,
+    "image_2": null
+}
+```
