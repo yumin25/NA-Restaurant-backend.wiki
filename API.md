@@ -133,3 +133,7 @@
     "image_2": null
 }
 ```
+
+# na/id/destroyrestaurant/
+***
+## DELETE
