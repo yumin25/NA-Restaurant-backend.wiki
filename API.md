@@ -71,20 +71,22 @@
 ### Response Body
 ```json
 {
-    "user": {
-        "id": 3,
-        "username": "aa@gmail.com",
-        "email": "aa@gmail.com",
-        "nickname": "harry"
-    },
-    "token": "d6f3385efe0ee37ea1362dde4a4ee727c3"
+    "restaurant_id": 2,
+    "restaurant_name": "aaaa",
+    "latitude": 11.1111,
+    "longitude": 11.1111,
+    "restaurant_address": "",
+    "business_hours": "",
+    "restaurant_phone": "",
+    "image_1": null,
+    "image_2": null
 }
 ```
 
 # na/id/updaterestaurant/
 ***
 
-## POST
+## PUT, PATCH
 ### Request Body
 ```json
 {
