@@ -51,8 +51,10 @@
 }
 ```
 
-# na/createrestaurant/
+# na/restaurant/
 ***
+
+레스토랑 추가
 
 ## POST
 ### Request Body
@@ -71,7 +73,7 @@
 ### Response Body
 ```json
 {
-    "restaurant_id": 2,
+    "restaurant_id": 3,
     "restaurant_name": "aaaa",
     "latitude": 11.1111,
     "longitude": 11.1111,
@@ -83,36 +85,23 @@
 }
 ```
 
-# na/id/updaterestaurant/
+# na/restaurant/<id>
 ***
 
-## PUT, PATCH
-### Request Body
-```json
-{
-    "restaurant_name": "bbbb",
-    "latitude": 11.1111,
-    "longitude": 11.1111,
-    "restaurant_address": "",
-    "business_hours": "",
-    "restaurant_phone": "",
-    "image_1": null,
-    "image_2": null
-}
-```
+## GET
+레스토랑 정보 조회
+
 ### Response Body
 ```json
-{
-    "restaurant_id": 1,
-    "restaurant_name": "bbbb",
-    "latitude": 11.1111,
-    "longitude": 11.1111,
-    "restaurant_address": "",
-    "business_hours": "",
-    "restaurant_phone": "",
-    "image_1": null,
-    "image_2": null
-}
+{"restaurant_id":3,
+"restaurant_name":"aaaa",
+"latitude":11.1111,
+"longitude":11.1111,
+"restaurant_address":"",
+"business_hours":"",
+"restaurant_phone":"",
+"image_1":null,
+"image_2":null}
 ```
 
 # na/id/retrieverestaurant/
