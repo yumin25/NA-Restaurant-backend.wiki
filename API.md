@@ -1,6 +1,7 @@
 # auth/createuser/
 ***
 
+유저 생성
 ## POST
 ### Request Body
 ```json
@@ -25,7 +26,7 @@
 }
 ```
 
-
+로그인
 # auth/login/
 ***
 
@@ -50,6 +51,21 @@
     "token": "d6f3385efe0ee37ea1362dde4a4ee727c3"
 }
 ```
+# auth/user
+***
+
+내 정보 조회
+## GET
+### Request Header
+Authorization : Token afadfaewfaewfadfasdf
+
+### Response Body
+```json
+{
+    "username": "aa@gmail.com"
+}
+```
+
 
 # na/restaurant/
 ***
@@ -110,3 +126,30 @@
 ## PUT
 
 ## PATCH
+
+# na/mymap/
+***
+
+나의 맛집 지도 조회
+
+## GET
+### Request Header
+Authorization : Token afadfaewfaewfadfasdf
+
+### Response Body
+```json
+{
+    "mymap": [
+        {
+            "my_map_id": 1,
+            "my_id": {
+                "username": "aa@gmail.com"
+            },
+            "my_restaurant": {
+                "restaurant_name": "aaaa",
+                "restaurant_address": null
+            }
+        }
+    ]
+}
+```
