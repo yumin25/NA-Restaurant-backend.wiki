@@ -1,8 +1,8 @@
 # auth/createuser/
 ***
-
-유저 생성
 ## POST
+유저 생성
+
 ### Request Body
 ```json
 {
@@ -26,11 +26,12 @@
 }
 ```
 
-로그인
+
 # auth/login/
 ***
 
 ## POST
+로그인
 ### Request Body
 ```json
 {
@@ -54,8 +55,8 @@
 # auth/user
 ***
 
-내 정보 조회
 ## GET
+내 정보 조회
 ### Request Header
 Authorization : Token afadfaewfaewfadfasdf
 
@@ -70,9 +71,9 @@ Authorization : Token afadfaewfaewfadfasdf
 # na/restaurant/
 ***
 
+## POST
 레스토랑 추가
 
-## POST
 ### Request Body
 ```json
 {
