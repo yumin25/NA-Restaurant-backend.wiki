@@ -131,9 +131,10 @@ Authorization : Token afadfaewfaewfadfasdf
 # na/mymap/
 ***
 
-나의 맛집 지도 조회
 
 ## GET
+나의 맛집 지도 조회
+
 ### Request Header
 Authorization : Token afadfaewfaewfadfasdf
 
