@@ -59,7 +59,9 @@ Authorization : Token afadfaewfaewfadfasdf
 ### Response Body
 ```json
 {
-    "username": "aa@gmail.com"
+    "username": "aa@gmail.com",
+    "email": "aa@gmail.com",
+    "nickname": "aaaa"
 }
 ```
 
