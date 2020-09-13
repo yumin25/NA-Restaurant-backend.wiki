@@ -42,15 +42,11 @@
 
 ### Response Body
 ```json
+
 {
-    "user": {
-        "id": 3,
-        "username": "aa@gmail.com",
-        "email": "aa@gmail.com",
-        "nickname": "harry"
-    },
     "token": "d6f3385efe0ee37ea1362dde4a4ee727c3"
 }
+
 ```
 # auth/user
 ***
