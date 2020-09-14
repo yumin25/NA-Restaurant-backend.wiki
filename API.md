@@ -126,9 +126,9 @@ Authorization : Token afadfaewfaewfadfasdf
 
 ## PATCH
 
+
 # na/mymap/
 ***
-
 
 ## GET
 나의 맛집 지도 조회
@@ -153,3 +153,12 @@ Authorization : Token afadfaewfaewfadfasdf
     }
 ]
 ```
+
+
+# na/<my_map_id>/deletemymap/
+***
+## DELETE
+나의 맛집 지도 삭제
+
+### Request Header
+Authorization : Token afadfaewfaewfadfasdf
