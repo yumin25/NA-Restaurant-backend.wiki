@@ -138,18 +138,18 @@ Authorization : Token afadfaewfaewfadfasdf
 
 ### Response Body
 ```json
-{
-    "mymap": [
-        {
-            "my_map_id": 1,
-            "my_id": {
-                "username": "aa@gmail.com"
-            },
-            "my_restaurant": {
-                "restaurant_name": "aaaa",
-                "restaurant_address": null
-            }
+[
+    {
+        "my_restaurant": {
+            "restaurant_name": "aaaa",
+            "restaurant_address": null
         }
-    ]
-}
+    },
+    {
+        "my_restaurant": {
+            "restaurant_name": "안녕",
+            "restaurant_address": "경기도 일산동구"
+        }
+    }
+]
 ```
