@@ -188,7 +188,7 @@ Authorization : Token afadfaewfaewfadfasdf
 }
 ```
 ## PUT
-식당 카테고리 업데이트
+식당 카테고리 생성, 업데이트
 
 ### Request Body
 ```json
