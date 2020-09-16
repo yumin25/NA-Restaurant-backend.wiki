@@ -187,7 +187,7 @@ Authorization : Token afadfaewfaewfadfasdf
     "currency_category": "l"
 }
 ```
-##PUT
+## PUT
 식당 카테고리 업데이트
 
 ### Request Body
