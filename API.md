@@ -162,3 +162,60 @@ Authorization : Token afadfaewfaewfadfasdf
 
 ### Request Header
 Authorization : Token afadfaewfaewfadfasdf
+
+# na/ca/<restaurant_id>
+***
+
+## GET
+식당 카테고리 조희
+
+### Response Body
+```json
+{
+    "restaurant": {
+        "restaurant_id": 4,
+        "restaurant_name": "너랑나달달해",
+        "latitude": 11.1111,
+        "longitude": 12.1111,
+        "restaurant_address": "경기도 고양시",
+        "business_hours": null,
+        "restaurant_phone": null,
+        "image_1": null,
+        "image_2": null
+    },
+    "food_category": "s",
+    "currency_category": "l"
+}
+```
+##PUT
+식당 카테고리 업데이트
+
+### Request Body
+```json
+{
+    "food_category": "s",
+    "currency_category": "l"
+}
+```
+
+### Response Body
+```json
+{
+    "restaurant": {
+        "restaurant_id": 2,
+        "restaurant_name": "aaaa",
+        "latitude": 11.1111,
+        "longitude": 11.1111,
+        "restaurant_address": null,
+        "business_hours": null,
+        "restaurant_phone": null,
+        "image_1": "http://ec2-54-180-31-130.ap-northeast-2.compute.amazonaws.com/media/restaurant/2020/09/08/landscape-5356009_1920.jpg",
+        "image_2": null
+    },
+    "food_category": "s",
+    "currency_category": "l"
+}
+```
+### Response Body
+## DELETE
+식당 카테고리 삭제
