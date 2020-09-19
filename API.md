@@ -183,6 +183,54 @@ Authorization : Token afadfaewfaewfadfasdf
 ]
 ```
 
+# na/menu/create/<restaurant_id>
+***
+
+## POST
+메뉴 추가
+
+### Request Body
+```json
+{
+    "menu_name" : "뼈해장국",
+    "menu_price" : "10000원"
+}
+```
+### Response Body
+```json
+{
+    "menu_id": 2,
+    "menu_name": "뼈해장국",
+    "menu_price": "10000원"
+}
+```
+
+# na/menu/<restaurant_id>
+***
+
+## GET
+메뉴 조회
+
+### Response Body
+```json
+[
+    {
+        "menu_id": 2,
+        "menu_name": "뼈해장국",
+        "menu_price": "10000원"
+    },
+    {
+        "menu_id": 3,
+        "menu_name": "감자탕",
+        "menu_price": "9000원"
+    }
+]
+```
+# na/<menu_id>/deletemenu/
+***
+## DELETE
+메뉴 삭제
+
 
 # na/<my_map_id>/deletemymap/
 ***
@@ -191,6 +239,8 @@ Authorization : Token afadfaewfaewfadfasdf
 
 ### Request Header
 Authorization : Token afadfaewfaewfadfasdf
+
+
 
 # na/ca/<restaurant_id>
 ***
