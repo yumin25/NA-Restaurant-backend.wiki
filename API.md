@@ -126,6 +126,35 @@ Authorization : Token afadfaewfaewfadfasdf
 
 ## PATCH
 
+# na/cmymap/
+***
+
+## POST
+나의 맛집 지도 생성
+
+### Request Body
+Authorization : Token afadfaewfaewfadfasdf
+
+### Response Body
+```json
+{
+    "my_restaurant":2
+}
+```
+
+### Response Body
+```json
+{
+    "my_map_id": 6,
+    "my_id": {
+        "username": "aa@gmail.com",
+        "email": "aa@gmail.com",
+        "nickname": "aaaa"
+    },
+    "my_restaurant": 2
+}
+```
+
 
 # na/mymap/
 ***
