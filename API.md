@@ -100,7 +100,7 @@ Authorization : Token afadfaewfaewfadfasdf
 }
 ```
 
-# na/restaurant/<id>
+# na/restaurant/<restaurant_id>
 ***
 
 ## GET
