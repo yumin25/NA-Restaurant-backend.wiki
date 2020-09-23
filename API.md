@@ -75,10 +75,11 @@ Authorization : Token afadfaewfaewfadfasdf
 ### Request Body
 ```json
 {
-    "restaurant_name": "aaaa",
+    "restaurant_name": "식당",
+    "restaurant_region": "공릉2동",
     "latitude": 11.1111,
     "longitude": 11.1111,
-    "restaurant_address": "",
+    "restaurant_address": "서울특별시 노원구 공릉2동",
     "business_hours": "",
     "restaurant_phone": "",
     "image_1": null,
@@ -88,11 +89,12 @@ Authorization : Token afadfaewfaewfadfasdf
 ### Response Body
 ```json
 {
-    "restaurant_id": 3,
-    "restaurant_name": "aaaa",
+    "restaurant_id": 2,
+    "restaurant_name": "식당",
+    "restaurant_region": "공릉2동",
     "latitude": 11.1111,
     "longitude": 11.1111,
-    "restaurant_address": "",
+    "restaurant_address": "서울특별시 노원구 공릉2동",
     "business_hours": "",
     "restaurant_phone": "",
     "image_1": null,
@@ -100,11 +102,36 @@ Authorization : Token afadfaewfaewfadfasdf
 }
 ```
 
+
+# na/restaurant/<restaurant_region>
+***
+
+## GET
+동별 레스토랑 조회
+
+### Response Body
+```json
+[
+    {
+        "restaurant_id": 2,
+        "restaurant_name": "식당",
+        "restaurant_region": "공릉2동",
+        "latitude": 11.1111,
+        "longitude": 11.1111,
+        "restaurant_address": "서울특별시 노원구 공릉2동",
+        "business_hours": "",
+        "restaurant_phone": "",
+        "image_1": null,
+        "image_2": null
+    }
+]
+```
+
 # na/restaurant/<restaurant_id>
 ***
 
 ## GET
-레스토랑 정보 조회
+레스토랑 상세 정보 조회
 
 ### Response Body
 ```json
