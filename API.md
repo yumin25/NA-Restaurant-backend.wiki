@@ -376,3 +376,63 @@ Authorization : Token afadfaewfaewfadfasdf
     "review_star": 5
 }
 ```
+
+# na/review/local/<restaurant_id>
+***
+
+## GET
+현지인 리뷰 조회
+### Response Body
+```json
+[
+    {
+        "review_local_id": 1,
+        "review_user": {
+            "username": "aa@gmail.com",
+            "email": "aa@gmail.com",
+            "nickname": "harry",
+            "user_region": "공릉2동"
+        },
+        "review_menu": {
+            "menu_id": 1,
+            "menu_name": "메뉴1",
+            "menu_price": "10000원"
+        },
+        "review_title": "맛있어요",
+        "review_text": "추천해요",
+        "review_date": "2020-09-27T23:47:16.862223+09:00",
+        "review_star": 5,
+        "review_restaurant": 1
+    }
+]
+```
+
+# na/review/other/<restaurant_id>
+***
+
+## GET
+외부인 리뷰 조회
+### Response Body
+```json
+[
+    {
+        "review_other_id": 1,
+        "review_user": {
+            "username": "aa@gmail.com",
+            "email": "aa@gmail.com",
+            "nickname": "harry",
+            "user_region": "공릉2동"
+        },
+        "review_menu": {
+            "menu_id": 2,
+            "menu_name": "메뉴1",
+            "menu_price": "12000원"
+        },
+        "review_title": "그냥 그래요",
+        "review_text": "평범한 맛",
+        "review_date": "2020-09-27T23:57:48.750482+09:00",
+        "review_star": 3,
+        "review_restaurant": 2
+    }
+]
+```
