@@ -65,6 +65,21 @@ Authorization : Token afadfaewfaewfadfasdf
 }
 ```
 
+## auth/updateuser/<user_region>
+지역 정보 인증
+***
+## PATCH
+
+### Response Body
+```json
+{
+    "username": "aa@gmail.com",
+    "email": "aa@gmail.com",
+    "nickname": "harry",
+    "user_region": "공릉2동"
+}
+```
+
 
 # na/restaurant/
 ***
