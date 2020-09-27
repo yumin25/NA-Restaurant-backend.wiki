@@ -65,9 +65,10 @@ Authorization : Token afadfaewfaewfadfasdf
 }
 ```
 
-## auth/updateuser/<user_region>
-지역 정보 인증
+# auth/updateuser/<user_region>
 ***
+지역 정보 인증
+
 ## PATCH
 
 ### Response Body
