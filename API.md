@@ -67,9 +67,9 @@ Authorization : Token afadfaewfaewfadfasdf
 
 # auth/updateuser/<user_region>
 ***
-지역 정보 인증
 
 ## PATCH
+지역 정보 인증
 
 ### Response Body
 ```json
@@ -341,3 +341,38 @@ Authorization : Token afadfaewfaewfadfasdf
 ### Response Body
 ## DELETE
 식당 카테고리 삭제
+
+# na/review/create
+***
+
+## POST
+리뷰 작성
+### Request Header
+Authorization : Token afadfaewfaewfadfasdf
+### Request Body
+```json
+{
+    "review_title" : "맛있어요",
+    "review_text" : "추천해요",
+    "review_menu" : 1,
+    "review_restaurant" : 1,
+    "review_star" : 5
+}
+```
+
+### Response Body
+```json
+{
+    "review_user": {
+        "username": "aa@gmail.com",
+        "email": "aa@gmail.com",
+        "nickname": "harry",
+        "user_region": "공릉2동"
+    },
+    "review_menu": 1,
+    "review_restaurant": 1,
+    "review_title": "맛있어요",
+    "review_text": "추천해요",
+    "review_star": 5
+}
+```
