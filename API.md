@@ -175,10 +175,10 @@ Authorization : Token afadfaewfaewfadfasdf
 ## POST
 나의 맛집 지도 생성
 
-### Request Body
+### Request Header
 Authorization : Token afadfaewfaewfadfasdf
 
-### Response Body
+### Request Body
 ```json
 {
     "my_restaurant":2
@@ -200,9 +200,8 @@ Authorization : Token afadfaewfaewfadfasdf
 
 
 # na/mymap/
-***
 
-## GET
+## POST
 나의 맛집 지도 조회
 
 ### Request Header
